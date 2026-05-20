@@ -191,10 +191,10 @@ fireEvent.click(radioMen);
 
 ### `npm ci`
 
-- `npm ci` is a built-in npm command
-- it's not defined in package.json scripts, it's part of npm itself.
-- Installs all dependencies from `package-lock.json` exactly.
 - [test.yml](.github/workflows/test.yml)
-- npm run test → runs vitest in watch mode (waits for file changes, runs forever) — not suitable for CI
-- npm run test:coverage → runs vitest run --coverage in one-shot mode (runs once and exits) — perfect for CI
+- `npm ci` is a built-in npm command
 - The CI pipeline installs exact dependencies with npm ci, then runs all unit tests once and generates a coverage report with npm run test:coverage.
+```bash
+npm ci
+npm run test:coverage
+```
