@@ -1,5 +1,3 @@
-# CI pipeline
-
 ## Workflow file
 
 - [test.yml](.github/workflows/test.yml)
