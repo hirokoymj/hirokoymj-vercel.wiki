@@ -1,4 +1,4 @@
-# hirokoymj.com Technical Notes
+# Technical Notes
 
 ## Table of Contents
 
