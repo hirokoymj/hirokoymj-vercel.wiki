@@ -1,7 +1,6 @@
-# Publish Docker Package
 
 - [Publish Docker Package](#publish-docker-package)
-  - [Overview](#overview)
+  - [Workflow](#workflow)
   - [Output](#output)
   - [Docker Actions Used](#docker-actions-used)
   - [Docker commands](#docker-commands)
@@ -14,7 +13,7 @@
     - [List running containers](#list-running-containers)
   - [References](#references)
 
-## Overview
+## Workflow 
 
 - The workflow [docker-publish.yml](.github/workflows/docker-publish.yml) allows to setup automation to publish 🐳 Docker images to GitHub Container Registry (`ghcr.io`).
 
