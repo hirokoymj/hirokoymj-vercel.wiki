@@ -1,6 +1,6 @@
 ## Workflow file
 
-- [test.yml](.github/workflows/test.yml)
+- [ci-pipeline.yml](https://github.com/hirokoymj/hirokoymj-vercel/blob/main/.github/workflows/ci-pipeline.yml)
 
 ## Triggers
 
