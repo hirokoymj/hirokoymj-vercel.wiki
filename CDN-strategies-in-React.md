@@ -1,7 +1,7 @@
 ## What is CDN (Content Delivery Network)?
 
 - CDN is a network of globally distributed servers.
-- It delivers your static assets from the nearest server to the user -> reducing loading time.
+- It delivers your static assets from the **nearest server** to the user -> reducing loading time.
 
 ## CDN Strategies in React 
 
